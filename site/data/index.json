@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:28:16+00:00",
+ "updated": "2026-12-15T21:43:31+00:00",
  "semester": "осенний семестр 2026/2027",
  "weekStart": "2026-08-31",
  "source": "https://kazangmu.ru/obuchenie/studentam/raspisanie-zanyatij",
@@ -138,10 +138,10 @@
      "fn": "o_26-27_1103_1-11.xlsx"
     },
     {
-     "label": "1103 12-17 неделя",
-     "url": "https://cloud.kazangmu.ru/index.php/s/GBEwZTryGXwnLxY",
-     "lm": "Mon, 23 Nov 2026 09:29:25 GMT",
-     "fn": "o_26-27_1103_12-17.xlsx"
+     "label": "1103 1-18 неделя",
+     "url": "https://cloud.kazangmu.ru/index.php/s/pBSFpo9Zt3dCCFc",
+     "lm": "Tue, 15 Dec 2026 13:45:15 GMT",
+     "fn": "o_26-27_1103_1-18.xlsx"
     },
     {
      "label": "2 курс",
@@ -192,7 +192,7 @@
      "fn": "o_26-27_lech_4-6_cycle.xlsx"
     }
    ],
-   "hash": "1f988e65a9"
+   "hash": "071570e828"
   },
   {
    "id": "ped",
